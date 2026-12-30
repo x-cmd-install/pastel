@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,685 · **Forks**: 162 · **Open issues**: 141 · **Contributors**: 43
+- **Stars**: 6,687 · **Forks**: 162 · **Open issues**: 141 · **Contributors**: 43
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 115 · **Open PRs**: 25 · **Closed issues**: 116 · **Open issues**: 25 · **Commits**: 541
+- **Releases**: 15 · **Merged PRs**: 115 · **Open PRs**: 26 · **Closed issues**: 116 · **Open issues**: 25 · **Commits**: 541
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 8 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 8 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 11 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 16 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 1 | 9 | 24 | 3 | 4 | 12 |
-| last720d | 2025-01-08 | 2 | 33 | 25 | 9 | 6 | 48 |
+| 30d | 2026-11-30 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 9 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 12 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 17 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 1 | 9 | 25 | 3 | 4 | 12 |
+| last720d | 2025-01-09 | 2 | 33 | 26 | 9 | 6 | 48 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for pastel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:16:42Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:09:16Z._
